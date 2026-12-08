@@ -3,7 +3,7 @@ module github.com/andsens/unpushed
 go 1.26
 
 require (
-	fyne.io/fyne/v2 v2.8.3
+	fyne.io/fyne/v2 v2.8.4
 	github.com/docopt/docopt-go v0.0.0-20180111231733-ee0de3bc6815
 	github.com/fsnotify/fsnotify v1.10.1
 	github.com/rymdport/portal v0.4.3-0.20260923164458-f5459091ff06
@@ -19,7 +19,7 @@ require (
 	github.com/davecgh/go-spew v1.1.1 // indirect
 	github.com/dnephin/pflag v1.0.7 // indirect
 	github.com/fatih/color v1.18.0 // indirect
-	github.com/fyne-io/gl-js v0.2.1-0.20260315212741-029c47fd27e8 // indirect
+	github.com/fyne-io/gl-js v0.2.1-0.20261121122654-840fe93a293a // indirect
 	github.com/fyne-io/glfw-js v0.4.0 // indirect
 	github.com/fyne-io/image v0.1.1 // indirect
 	github.com/fyne-io/oksvg v0.2.1-0.20260918172519-a9af55fa95d9 // indirect
