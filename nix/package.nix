@@ -19,7 +19,7 @@ buildGo126Module {
   name = "unpushed";
   meta.mainProgram = "unpushed";
   src = ../src;
-  vendorHash = "sha256-2JyuQN6+AW6lu4eIjuRKrpsNn9KTGqdPvoJ7EdHml5M=";
+  vendorHash = "sha256-GmXaLLE+mRBVlXoOcSLDpCgrOLFXjwOp7UctNNFgTuM=";
   # go-glfw builds for either X11 or Wayland, migrated_fynedo has fyne check
   # that UI calls come through fyne.Do
   tags = [
